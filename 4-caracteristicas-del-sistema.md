@@ -1,6 +1,6 @@
-|columna1|columna2||columna3|
+|columna1|columna2|columna3|
 |--------|--------|---------|
-|conenido1|contenido2|contenido3|
+|HU002|contenido2|contenido3|
 
 
-|[hu002]| 
+|[HU002]| (https://app.diagrams.net/)
