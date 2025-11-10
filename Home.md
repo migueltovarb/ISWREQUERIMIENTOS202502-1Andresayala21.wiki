@@ -1,13 +1,36 @@
-Welcome to the ISWREQUERIMIENTOS202502-1Andresayala21 wiki!
+# Plataforma de Pedidos para el Restaurante [QUE BUEN SABOR]
 
- # Plataforma de Pedidos para un Restaurante
+Bienvenido a la Wiki de Documentación del Proyecto **"Plataforma de Pedidos en Línea"**
 
-Proyecto presentado como requisito para la aprobación del curso Ingeniería de Requisitos, del programa de Ingeniería de Software – Campus Pasto.
+Este espacio centraliza todos los requisitos, especificaciones técnicas y la documentación necesaria para el desarrollo, implementación y mantenimiento del nuevo sistema de pedidos digitales.
 
-El sistema de gestión de pedidos para un restaurante está diseñado para optimizar la administración de órdenes en línea, facilitando la interacción entre clientes, personal de cocina y repartidores. Entre sus funcionalidades principales se incluyen la creación de menús digitales con información detallada de los productos (nombre, descripción, precio, categoría y disponibilidad), la toma de pedidos personalizados por parte de los clientes, y la integración con pasarelas de pago seguras para realizar transacciones en línea.
+---
 
-El sistema actúa como plataforma de acceso para que los usuarios puedan crear cuentas, iniciar y cerrar sesión, visualizar el menú completo, personalizar su orden, agregar productos al carrito y realizar el seguimiento del estado de su pedido. Además, permite la edición de datos personales y de contacto, así como la consulta del historial de compras.
+## Propósito del Proyecto
 
-El sistema diferencia claramente entre pedidos para recoger en el restaurante o para entrega a domicilio, mostrando tiempos estimados y opciones de pago. También incluye notificaciones automáticas que informan al cliente sobre el progreso de su pedido (en preparación, listo o en camino).
+El objetivo principal es modernizar la experiencia del cliente e incrementar la eficiencia operativa del restaurante mediante la creación de un sistema que permite:
+1.  **Pedidos en Línea:** Los clientes pueden ver el menú y hacer pedidos desde cualquier lugar.
+2.  **Personalización:** El cliente puede modificar su orden (ingredientes, adiciones, etc.).
+3.  **Notificaciones:** Comunicación en tiempo real sobre el estado del pedido (en preparación, listo para recoger/enviar).
 
-Por otro lado, el sistema incorpora módulos administrativos para el control de inventario, registro de ventas, seguimiento de entregas, generación de reportes estadísticos y gestión de promociones o descuentos. Todo esto respaldado por una base de datos escalable, autenticación por roles (cliente, repartidor, administrador) y cumplimiento de normativas de protección de datos.
+##  Estructura de la Documentación (Mapa del Sitio)
+
+Utiliza los enlaces del menú lateral para navegar por las secciones detalladas del proyecto. A continuación, un resumen del contenido de cada página:
+
+| N° | Página | Contenido Clave |
+| :--- | :--- | :--- |
+| **1.** | **Introducción** | **Visión del Negocio:** Justificación del proyecto, objetivos de negocio (ej. aumentar ventas, reducir errores) y contexto general. |
+| **2.** | **Descripción general** | **Arquitectura de Alto Nivel:** Mapa de los componentes principales del sistema (Cliente, Cocina, Administración) y la tecnología a utilizar (stack). |
+| **3.** | **Requisitos externos** | **Dependencias:** Lista de *hardware* necesario (impresoras, tabletas) y servicios externos (pasarela de pago como Stripe/PayU, servicio de email/SMS). |
+| **4.** | **Características del sistema** | **Requisitos Funcionales (El QUÉ):** Listado detallado de todas las funciones que debe realizar la plataforma (ej. Gestión de Menú, Proceso de Pago, Historial de Pedidos). |
+| **5.** | **Requisitos sin funciones** | **Requisitos No Funcionales (El CÓMO):** Especificaciones de calidad, como la **Seguridad** de los datos de pago, el **Rendimiento** (tiempo de carga) y la **Usabilidad** del diseño. |
+
+---
+
+## Equipo de Proyecto y Contacto
+
+| Líder de Requisitos | Última Revisión de Home |
+| :--- | :--- |
+| Adres Fabricio Ayala Narváez | 10-11-2025 |
+
+*Para consultas o sugerencias, por favor cree una 'Cuestión' (Issue) en el repositorio principal.*
