@@ -1,4 +1,4 @@
-# Plataforma de Pedidos para el Restaurante [QUE BUEN SABOR]
+# Plataforma de Pedidos para el Restaurante (QUE BUEN SABOR)
 
 Bienvenido a la Wiki de Documentación del Proyecto **"Plataforma de Pedidos en Línea"**
 
