@@ -1,21 +1,25 @@
 # Plataforma de Pedidos para el Restaurante (QUE BUEN SABOR)
 
-Bienvenido a la Wiki de Documentación del Proyecto **"Plataforma de Pedidos en Línea"**
-
-Este espacio centraliza todos los requisitos, especificaciones técnicas y la documentación necesaria para el desarrollo, implementación y mantenimiento del nuevo sistema de pedidos digitales.
+Bienvenido a la Wiki del Proyecto **“Plataforma de Pedidos en Línea”**, el espacio donde reunimos toda la información clave sobre el desarrollo de nuestro nuevo sistema digital de pedidos.
+Aquí encontrarás desde los requisitos y especificaciones técnicas hasta las guías para su implementación y mantenimiento.
 
 ---
 
 ## Propósito del Proyecto
 
-El objetivo principal es modernizar la experiencia del cliente e incrementar la eficiencia operativa del restaurante mediante la creación de un sistema que permite:
-1.  **Pedidos en Línea:** Los clientes pueden ver el menú y hacer pedidos desde cualquier lugar.
-2.  **Personalización:** El cliente puede modificar su orden (ingredientes, adiciones, etc.).
-3.  **Notificaciones:** Comunicación en tiempo real sobre el estado del pedido (en preparación, listo para recoger/enviar).
+Nuestro objetivo es mejorar la experiencia del cliente y optimizar las operaciones del restaurante a través de una plataforma moderna, práctica y segura.
+
+Con este sistema buscamos:
+
+**1. Pedidos en línea:** los clientes podrán consultar el menú, realizar pedidos y pagar fácilmente desde cualquier lugar.
+
+**2. Personalización de órdenes:** cada usuario podrá ajustar su pedido a su gusto, modificando ingredientes o agregando extras.
+
+**2. Notificaciones en tiempo real:** el sistema informará automáticamente el estado del pedido, ya sea que esté en preparación, listo para recoger o en camino.
 
 ##  Estructura de la Documentación (Mapa del Sitio)
 
-Utiliza los enlaces del menú lateral para navegar por las secciones detalladas del proyecto. A continuación, un resumen del contenido de cada página:
+A continuación, un resumen de lo que encontrarás en cada página:
 
 | N° | Página | Contenido Clave |
 | :--- | :--- | :--- |
