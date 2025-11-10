@@ -29,8 +29,10 @@ Utiliza los enlaces del menú lateral para navegar por las secciones detalladas 
 
 ## Equipo de Proyecto y Contacto
 
-| Líder de Requisitos | Última Revisión de Home |
-| :--- | :--- |
-| Adres Fabricio Ayala Narváez | 10-11-2025 |
+**Líder de Requisitos:** Andres Fabricio Ayala Narváez
+**Contacto:** 3127322382 
+**Última Revisión de Home:** 10-11-2025
+
+
 
 *Para consultas o sugerencias, por favor cree una 'Cuestión' (Issue) en el repositorio principal.*
