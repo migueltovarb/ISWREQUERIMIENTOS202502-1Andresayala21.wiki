@@ -17,17 +17,17 @@ Con este sistema buscamos:
 
 **2. Notificaciones en tiempo real:** el sistema informará automáticamente el estado del pedido, ya sea que esté en preparación, listo para recoger o en camino.
 
-##  Estructura de la Documentación (Mapa del Sitio)
+##  Estructura de la Documentación
 
 A continuación, un resumen de lo que encontrarás en cada página:
 
 | N° | Página | Contenido Clave |
 | :--- | :--- | :--- |
-| **1.** | **Introducción** | **Visión del Negocio:** Justificación del proyecto, objetivos de negocio (ej. aumentar ventas, reducir errores) y contexto general. |
-| **2.** | **Descripción general** | **Arquitectura de Alto Nivel:** Mapa de los componentes principales del sistema (Cliente, Cocina, Administración) y la tecnología a utilizar (stack). |
-| **3.** | **Requisitos externos** | **Dependencias:** Lista de *hardware* necesario (impresoras, tabletas) y servicios externos (pasarela de pago como Stripe/PayU, servicio de email/SMS). |
-| **4.** | **Características del sistema** | **Requisitos Funcionales (El QUÉ):** Listado detallado de todas las funciones que debe realizar la plataforma (ej. Gestión de Menú, Proceso de Pago, Historial de Pedidos). |
-| **5.** | **Requisitos sin funciones** | **Requisitos No Funcionales (El CÓMO):** Especificaciones de calidad, como la **Seguridad** de los datos de pago, el **Rendimiento** (tiempo de carga) y la **Usabilidad** del diseño. |
+| **1.** | **Introducción** | Presenta la visión del proyecto, los objetivos de negocio y la justificación detrás de la creación de esta plataforma. |
+| **2.** | **Descripción general** | Explica la arquitectura del sistema, sus componentes principales (Cliente, Cocina, Administración) y las tecnologías que se van a utilizar. |
+| **3.** | **Requisitos externos** | Detalla las dependencias de hardware y servicios externos, como pasarelas de pago (Stripe, PayU) o sistemas de mensajería (email/SMS). |
+| **4.** | **Características del sistema** | Enumera las funcionalidades principales que debe ofrecer la plataforma: gestión del menú, pagos, historial de pedidos, entre otras. |
+| **5.** | **Requisitos No funciones** | Describe los estándares de calidad del sistema, como la seguridad de la información, la rapidez de carga y la facilidad de uso. |
 
 ---
 
@@ -41,4 +41,4 @@ A continuación, un resumen de lo que encontrarás en cada página:
 
 
 
-*Para consultas o sugerencias, por favor cree una 'Cuestión' (Issue) en el repositorio principal.*
+*Si tienes dudas, comentarios o sugerencias, puedes crear una **cuestión (Issue)** en el repositorio principal del proyecto.*
