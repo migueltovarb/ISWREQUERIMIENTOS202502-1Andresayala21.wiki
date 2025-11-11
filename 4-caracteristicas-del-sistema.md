@@ -3,4 +3,6 @@
 |HU02|contenido2|contenido3|
 
 
-|[HU02]| (https://app.diagrams.net/)
+|[HU02]|()
+
+(https://app.diagrams.net/)
