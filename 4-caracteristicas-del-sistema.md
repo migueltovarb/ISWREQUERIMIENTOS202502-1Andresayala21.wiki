@@ -2,7 +2,7 @@
 
 |Código|Título|Descripción|
 |------|------|-----------|
-|[Hu1.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/1)|Registrar datos Estudiantes|Permite al administrador ingresar la información básica de los estudiantes (nombre, documento, correo, programa y semestre)|
+|[Hu1.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/1)|Gestion de roles de usuario|Permite al administrador ingresar la información básica de los estudiantes (nombre, documento, correo, programa y semestre)|
 |[Hu1.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/2)|Registrar datos profesores|Facilita el registro de los datos personales y académicos de los docentes para vincularlos con los cursos que dictan|
 |[Hu1.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/3)|Registrar datos entes directivos|Registra la información de los entes directivos responsables del control y supervisión académica del sistema|
 |[Hu2.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/4)|Ingresar como administrador|Permite al administrador acceder al sistema mediante autenticación segura para gestionar usuarios, cursos y notas|
