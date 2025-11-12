@@ -2,95 +2,92 @@
 
 |Código|Título|Descripción|
 |------|------|-----------|
-|[Hu1.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/1)|Gestion de roles de usuario|Permite al administrador ingresar la información básica de los estudiantes (nombre, documento, correo, programa y semestre)|
-|[Hu1.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/2)|Registrar datos profesores|Facilita el registro de los datos personales y académicos de los docentes para vincularlos con los cursos que dictan|
-|[Hu1.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/3)|Registrar datos entes directivos|Registra la información de los entes directivos responsables del control y supervisión académica del sistema|
-|[Hu2.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/4)|Ingresar como administrador|Permite al administrador acceder al sistema mediante autenticación segura para gestionar usuarios, cursos y notas|
-|[Hu3.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/5)|Creación de cursos por nombre y ID para administradores|El administrador puede crear nuevos cursos asignándoles un nombre e identificador único dentro del sistema|
-|[Hu3.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/6)|Edición de cursos por nombre o ID para administradores| Permite modificar los datos de los cursos existentes según el nombre o el identificador registrado|
-|[Hu4.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/7)|Especificación de notas validas| Define los rangos o criterios de calificación aceptados para cada curso o evaluación dentro del sistema|
-|[Hu5.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/8)|Calcular promedio ponderado de un estudiante|Calcula automáticamente el promedio final de cada estudiante considerando el peso de cada evaluación|
-|[Hu6.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/9)|Registro de calificaciones. Profesores|Permite a los profesores ingresar las notas obtenidas por los estudiantes en las diferentes evaluaciones|
-|[Hu6.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/10)|Edición de calificaciones. Profesores|Autoriza a los profesores a modificar calificaciones previamente registradas, en caso de errores o ajustes|
-|[Hu6.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/11)|Eliminación de calificaciones. Pro| Da la posibilidad de eliminar calificaciones incorrectas o duplicadas ingresadas por el profesor|
-|[Hu7.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/12)|Consultar notas académicas. Est|Permite al estudiante visualizar sus notas por curso, tipo de evaluación y periodo académico|
-|[Hu8.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/13)|Descargar boletín informativo. Est| Facilita la descarga del boletín de calificaciones en formato PDF o similar para registro personal o institucional|
-|[Hu9.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/14)|Administrar Información por periodos académicos| El administrador puede gestionar los datos del sistema de acuerdo con el periodo o semestre correspondiente|
-|[Hu10.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/15)|Generar reportes (análisis administrativo)|Crea reportes institucionales para análisis de rendimiento académico o gestión administrativa|
-|[Hu11.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/16)|Notificaciones automáticas internas. Numero o correo|Envía avisos automáticos a estudiantes y profesores sobre actualizaciones de notas o reportes mediante correo electrónico o número registrado|
-|[Hu12.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/17)|Consultar Información actual importante para el profesor| Muestra al profesor datos relevantes del curso, fechas de entrega, observaciones o notas pendientes de registro|
-|[Hu12.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/18)|Apartado para Observaciones y comentarios| Proporciona un espacio donde el profesor puede dejar comentarios o retroalimentación sobre el desempeño de los estudiantes|
-|[Hu13.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/19)|Crear reportes| Permite la creación de reportes personalizados a partir de la información académica almacenada|
-|[Hu13.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/20)|Editar reportes creados| Facilita la modificación de reportes previamente generados por el administrador o los entes directivos|
-|[Hu13.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/21)|Eliminar reportes creados| Permite eliminar reportes obsoletos o erróneos del sistema|
-|[Hu13.04](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/22)|Exportar reportes|Genera archivos descargables (PDF, Excel) con la información consolidada de los reportes|
-|[Hu13.05](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/23)|Corregir notas con autorización| Permite corregir calificaciones erróneas previa validación o aprobación de un administrador superior|
-|[Hu13.06](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/24)|Aprobar o rechazar solicitudes| Faculta al administrador para aprobar o denegar solicitudes de modificación o registro de información enviadas por otros usuarios|
-|[Hu14.07](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/25)|permiso a ests de modificar sus *Datos*| Otorga a los estudiantes la posibilidad de actualizar su información personal con autorización administrativa|
-|[Hu14.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/26)|permiso a pros de modificar sus *Datos*| Permite a los profesores editar su información de contacto o datos profesionales bajo supervisión del administrador|
-|[Hu14.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/27)|Edición o recuperación de contraseña| Facilita a los usuarios recuperar o cambiar su contraseña en caso de olvido o actualización de seguridad|
-|[Hu15.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/28)|pantalla de inicio (presentación de la pagina)| Muestra la página principal del sistema con acceso a las opciones de inicio de sesión, registro y navegación inicial|
+|[HU1.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/1)|Gestion de roles de usuario |La historia permite al administrador gestionar los roles de usuario para asignar los permisos adecuados a cada uno mediante un menú desplegable y un botón de inicio de sesión. Solo el Administrador puede modificar los roles.|
+|[HU2.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/2)|Panel de administración |Esta historia permite al Administrador gestionar usuarios, menús, reportes y configuraciones del sistema, manteniendo el control total de la operación. Incluye creación y edición de datos, validaciones, confirmaciones y acceso exclusivo para administradores.|
+|[HU3.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/3)|Registro y consulta de medidas por mesero |Esta historia permite al Mesero registrar y consultar pedidos presenciales, mostrando su estado en tiempo real mediante etiquetas de color. Facilita la atención en mesa, el seguimiento de pedidos y restringe la edición solo al mesero que los creó.|
+|[HU4.04](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/4)|Visualizacion y actualización de pedidos por cocinero |Esta historia permite al Cocinero visualizar los pedidos pendientes y actualizar su estado a “Listo”, mostrando alertas y tiempos de preparación. Facilita una gestión ordenada de la cocina y mantiene informados al mesero o repartidor.|
+|[HU5.05](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/5)|Consulta y entrega de pedidos por repartidor |Esta historia permite al Repartidor consultar sus pedidos asignados, actualizar su estado y registrar incidencias, manteniendo un control claro y actualizado de las entregas hasta su finalización.|
+|[HU6.06](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/6)|Registro y consulta de pedidos | Esta historia permite al Cliente registrarse, iniciar sesión y consultar su historial de pedidos, además de calificar productos y recibir notificaciones de estado. Garantiza una experiencia segura, personalizada y con control total sobre sus compras.|
+|[HU7.07](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/7)|Registro de información completa del pedido| Esta historia permite al Sistema registrar y gestionar toda la información de los pedidos, garantizando su trazabilidad y control. Incluye validaciones, cálculos automáticos, generación de ID únicos y exportación de datos en formato CSV.|
+|[HU8.08](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/8)|Pagos en línea y en efectivo |Esta historia permite al Cliente realizar el pago en línea de su pedido con distintos métodos, garantizando validación segura, confirmación automática y trazabilidad de cada transacción en los reportes del sistema.|
+|[HU9.09](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/9)|Pedidos desde web o aplicación móvil |Esta historia permite al Cliente hacer pedidos en línea desde la web o la app, buscando y seleccionando productos fácilmente, con actualización automática del total y confirmación rápida de la compra.|
+|[HU10.10](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/10)|Modificacion y calificación de pedidos |Esta historia permite al Cliente modificar o cancelar un pedido pendiente, actualizando productos, cantidades o dirección antes de su confirmación, con notificaciones automáticas y una interfaz adaptable a web y móvil.|
+|[HU11.11](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/11)|Gestion dinámica del menú| Esta historia permite al Administrador del restaurante agregar, editar o eliminar platos del menú, asegurando que la carta esté siempre actualizada y visible para los clientes, con validaciones, vista previa y confirmaciones automáticas.|
+|[HU12.12](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/12)|Actualizacion automática del inventario |Esta historia permite al Sistema actualizar automáticamente el inventario según los pedidos, manteniendo el control del stock y registrando los movimientos en un historial con fecha, hora y motivo de ajuste.|
+|[HU13.13](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/13)|Manejo de estados del pedido| Esta historia permite al Sistema gestionar y mostrar los estados de los pedidos en tiempo real, asegurando una transición válida entre ellos, registro de cambios y una visualización clara del progreso con etiquetas de color.|
+|[HU14.14](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/14)|Generacion de reportes| Esta historia permite al Administrador generar reportes de ventas y pedidos con filtros por fecha, datos clave del negocio y opciones de exportar a Excel o PDF, facilitando el análisis y la toma de decisiones.|
+|[HU15.15](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/15)|Notificaciones |Esta historia permite al Cliente recibir notificaciones sobre el estado de sus pedidos, ya sea por correo o dentro del sistema, con un historial visible y configurable para mantenerse informado en tiempo real.|
 
-### 4.1.1 FUNCIONES de ADMINISTRADOR
 
-|Código|Título|
-|------|------|
-|[Hu1.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/1)|Registrar datos Estudiantes|
-|[Hu1.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/2)|Registrar datos profesores|
-|[Hu1.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/3)|Registrar datos entes directivos|
-|[Hu2.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/4)|Ingresar como administrador|
-|[Hu3.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/5)|Creación de cursos por nombre y ID para administradores|
-|[Hu3.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/6)|Edición de cursos por nombre o ID para administradores|
-|[Hu9.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/14)|Administrar Información por periodos académicos|
-|[Hu10.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/15)|Generar reportes (análisis administrativo)|
-|[Hu13.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/19)|Crear reportes|
-|[Hu13.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/20)|Editar reportes creados|
-|[Hu13.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/21)|Eliminar reportes creados|
-|[Hu13.04](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/22)|Exportar reportes|
-|[Hu13.05](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/23)|Corregir notas con autorización|
-|[Hu13.06](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/24)|Aprobar o rechazar solicitudes|
-|[Hu14.07](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/25)|permiso a ests de modificar sus *Datos*|
-|[Hu14.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/26)|permiso a pros de modificar sus *Datos*|
+##  Actores Principales y sus Historias de Usuario
 
-### 4.1.2 FUNCIONES de PROFESOR
+El sistema de gestión de pedidos identifica cinco actores principales que interactúan directamente con funcionalidades específicas: **Administrador**, **Mesero**, **Cocinero**, **Repartidor** y **Cliente**. También se incluyen las **Funcionalidades del Sistema** (transversales).
 
-|Código|Título|
-|------|------|
-|[Hu6.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/9)|Registro de calificaciones. Profesores|
-|[Hu6.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/10)|Edición de calificaciones. Profesores|
-|[Hu6.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/11)|Eliminación de calificaciones. Pro|
-|[Hu12.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/17)|Consultar Información actual importante para el profesor|
-|[Hu12.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/18)|Apartado para Observaciones y comentarios|
-|[Hu13.04](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/22)|Exportar reportes|
-|[Hu14.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/26)|permiso a pros de modificar sus *Datos*|
-|[Hu14.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/27)|Edición o recuperación de contraseña|
+---
 
-### 4.1.3 FUNCIONES de ESTUDIANTE
+### 4.2 Funciones del administrador (Admin)
 
-|Código|Título|
-|------|------|
-|[Hu7.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/12)|Consultar notas académicas. Est|
-|[Hu5.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/8)|Calcular promedio ponderado de un estudiante|
-|[Hu8.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/13)|Descargar boletín informativo. Est|
-|[Hu11.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/16)|Notificaciones automáticas internas. Numero o correo|
-|[Hu13.04](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/22)|Exportar reportes|
-|[Hu14.07](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/25)|permiso a ests de modificar sus *Datos*|
-|[Hu14.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/27)|Edición o recuperación de contraseña|
-|[Hu15.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/28)|pantalla de inicio (presentación de la pagina)|
+El Administrador tiene el control total del sistema, enfocándose en la gestión de usuarios, configuración y reportes.
 
-### 4.1.4 FUNCIONES de ENTES DIRECTIVOS
+| Código | Título |Descripción|
+| --- | --- | --- |
+|[HU1.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/1)| Gestión de roles de usuario | Modificar roles y asignar permisos a los usuarios. |
+|[HU2.02](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/2)| Panel de administración | Gestionar usuarios, menús, reportes y configuraciones del sistema. |
+|[HU11.11](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/11)| Gestión dinámica del menú | Agregar, editar o eliminar platos del menú. |
+|[HU14.14](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/14)| Generación de reportes | Generar reportes de ventas y pedidos con filtros y exportación. |
 
-|Código|Título|
-|------|------|
-|[Hu9.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/14)|Administrar Información por periodos académicos|
-|[Hu10.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/15)|Generar reportes (análisis administrativo)|
+---
 
-### 4.1.5 FUNCIONALIDADES GENERALES del SISTEMA
+### 4.3 Funciones del mesero 
 
-|Código|Título|
-|------|------|
-|[Hu4.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/7)|Especificación de notas validas|
-|[Hu5.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/8)|Calcular promedio ponderado de un estudiante|
-|[Hu11.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/16)|Notificaciones automáticas internas. Numero o correo|
-|[Hu14.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/27)|Edición o recuperación de contraseña|
-|[Hu15.01](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1OscarHernandezVel/issues/28)|pantalla de inicio (presentación de la pagina)|
+El Mesero se enfoca en la gestión y registro de pedidos presenciales en las mesas.
+
+| Código | Título |Descripción|
+| --- | --- | --- |
+|[HU3.03](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/3)| Registro y consulta de medidas por mesero | Registrar y consultar pedidos presenciales, y ver su estado en tiempo real. |
+
+---
+
+### 4.4 Funciones del cocinero
+
+El Cocinero se enfoca en la visualización, preparación y actualización del estado de los pedidos.
+
+| Código | Título |Descripción|
+| --- | --- | --- |
+|[HU4.04](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/4)| Visualización y actualización de pedidos por cocinero | Ver pedidos pendientes y actualizar su estado a “Listo”. |
+
+---
+
+### 4.5 Funciones del repartidor
+
+El Repartidor se enfoca en la consulta, entrega física y actualización del estado de los pedidos a domicilio.
+
+| Código | Título |Descripción|
+| --- | --- | --- |
+|[HU5.05](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/5)| Consulta y entrega de pedidos por repartidor | Consultar pedidos asignados y actualizar su estado hasta su finalización. |
+
+---
+
+### 4.5 Funciones del cliente
+
+El Cliente interactúa con la plataforma para buscar, ordenar, pagar, calificar y dar seguimiento a sus compras.
+
+| Código | Título |Descripción|
+| --- | --- | --- |
+|[HU6.06](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/6)| Registro y consulta de pedidos | Registrarse, iniciar sesión y consultar su historial de pedidos. |
+|[HU8.08](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/8)| Pagos en línea y en efectivo | Realizar el pago en línea o seleccionar la opción de pago en efectivo. |
+|[HU9.09](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/9)| Pedidos desde web o aplicación móvil | Hacer pedidos en línea (buscar y seleccionar productos). |
+|[HU10.10](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/10)|Modificación y calificación de pedidos | Modificar, cancelar un pedido pendiente o calificar productos. |
+|[HU15.15](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/15)| Notificaciones | Recibir notificaciones sobre el estado de sus pedidos (correo o app). |
+
+---
+
+### 4.6 Funciones del sistema (Funcionalidades Transversales)
+
+Estas historias describen funciones internas cruciales para la operación y trazabilidad que se ejecutan automáticamente por el sistema.
+
+| Código | Título |Descripción|
+| --- | --- | --- |
+|[HU7.07](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/7)| Registro de información completa del pedido | Registrar, calcular y gestionar toda la información de los pedidos (ID, trazabilidad). |
+|[HU12.12](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/12)| Actualización automática del inventario | Actualizar el stock automáticamente según los pedidos registrados. |
+|[HU13.13](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/13)| Manejo de estados del pedido | Gestionar las transiciones válidas y la visualización en tiempo real de los estados de un pedido. |
