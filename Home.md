@@ -44,7 +44,7 @@ A continuación, un resumen de lo que encontrarás en cada página:
 
 *Si tienes alguna duda o quieres proponer una mejora para el proyecto, puedes hacerlo creando una **Issue** en el repositorio principal:*
 
-* *Ve a la pestaña [Issues](https://github.com/tu-usuario/tu-repositorio/issues)*
+* *Ve a la pestaña [Issues](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues)*
 * *Haz clic en New issue.*
 * *Escribe tu mensaje y presiona Submit new issue.*
 
