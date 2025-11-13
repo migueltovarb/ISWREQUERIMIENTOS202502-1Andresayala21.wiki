@@ -48,4 +48,4 @@ A continuación, un resumen de lo que encontrarás en cada página:
 * *Haz clic en New issue.*
 * *Escribe tu mensaje y presiona Submit new issue.*
 
-*También puedes etiquetar tu Issue con etiquetas como *sugerencia, error, o pregunta para que sea más fácil clasificarla*
+*También puedes etiquetar tu Issue con etiquetas como **sugerencia, error, o pregunta** para que sea más fácil clasificarla*
