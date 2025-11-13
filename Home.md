@@ -39,8 +39,7 @@ A continuación, un resumen de lo que encontrarás en cada página:
 
 **Última Revisión de Home:** 10/11/2025
 
-
-
+### Dudas, comentarios o sugerencias 
 
 *Si tienes alguna duda o quieres proponer una mejora para el proyecto, puedes hacerlo creando una **Issue** en el repositorio principal:*
 
