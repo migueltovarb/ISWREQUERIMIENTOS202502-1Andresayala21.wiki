@@ -48,3 +48,5 @@ A continuación, un resumen de lo que encontrarás en cada página:
 * *Escribe tu mensaje y presiona Submit new issue.*
 
 *También puedes etiquetar tu Issue con etiquetas como **sugerencia, error, o pregunta** para que sea más fácil clasificarla*
+
+<img width="557" height="566" alt="image" src="https://github.com/user-attachments/assets/01753d1b-348f-4898-bb47-d75b85807b46" />
