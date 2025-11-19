@@ -17,7 +17,7 @@
 |[HU13.13](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/13)|Manejo de estados del pedido| Esta historia permite al Sistema gestionar y mostrar los estados de los pedidos en tiempo real, asegurando una transición válida entre ellos, registro de cambios y una visualización clara del progreso con etiquetas de color.|
 |[HU14.14](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/14)|Generacion de reportes| Esta historia permite al Administrador generar reportes de ventas y pedidos con filtros por fecha, datos clave del negocio y opciones de exportar a Excel o PDF, facilitando el análisis y la toma de decisiones.|
 |[HU15.15](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/15)|Notificaciones |Esta historia permite al Cliente recibir notificaciones sobre el estado de sus pedidos, ya sea por correo o dentro del sistema, con un historial visible y configurable para mantenerse informado en tiempo real.|
-|[HU16.16](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/15)|Notificaciones |Esta historia permite al Cliente recibir notificaciones sobre el estado de sus pedidos, ya sea por correo o dentro del sistema, con un historial visible y configurable para mantenerse informado en tiempo real.|
+|[HU16.16](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/16) |Notificaciones |El cliente necesita recibir una notificación inmediata cuando su pedido pase al estado “Listo”, incluso si la app está cerrada. La notificación debe mostrar la información clave del pedido y permitir abrir el seguimiento con un toque. El sistema debe garantizar que solo se envíe una notificación por pedido, registrarla internamente, mostrar un aviso dentro de la app si el usuario tiene las notificaciones apagadas y actualizar el tiempo estimado si cambia.|
 
 
 ##  Actores Principales y sus Historias de Usuario
@@ -80,7 +80,7 @@ El Cliente interactúa con la plataforma para buscar, ordenar, pagar, calificar 
 |[HU9.09](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/9)| Pedidos desde web o aplicación móvil | Hacer pedidos en línea (buscar y seleccionar productos). |
 |[HU10.10](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/10)|Modificación y calificación de pedidos | Modificar, cancelar un pedido pendiente o calificar productos. |
 |[HU15.15](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/15)| Notificaciones | Recibir notificaciones sobre el estado de sus pedidos (correo o app). |
-
+|[HU16.16](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/16) |Notificaciones |El cliente necesita recibir una notificación inmediata cuando su pedido pase al estado “Listo”.|
 ---
 
 ### 4.6 Funciones del sistema (Funcionalidades Transversales)
