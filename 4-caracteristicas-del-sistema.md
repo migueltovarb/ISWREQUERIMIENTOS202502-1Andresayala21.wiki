@@ -17,6 +17,7 @@
 |[HU13.13](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/13)|Manejo de estados del pedido| Esta historia permite al Sistema gestionar y mostrar los estados de los pedidos en tiempo real, asegurando una transición válida entre ellos, registro de cambios y una visualización clara del progreso con etiquetas de color.|
 |[HU14.14](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/14)|Generacion de reportes| Esta historia permite al Administrador generar reportes de ventas y pedidos con filtros por fecha, datos clave del negocio y opciones de exportar a Excel o PDF, facilitando el análisis y la toma de decisiones.|
 |[HU15.15](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/15)|Notificaciones |Esta historia permite al Cliente recibir notificaciones sobre el estado de sus pedidos, ya sea por correo o dentro del sistema, con un historial visible y configurable para mantenerse informado en tiempo real.|
+|[HU16.16](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Andresayala21/issues/15)|Notificaciones |Esta historia permite al Cliente recibir notificaciones sobre el estado de sus pedidos, ya sea por correo o dentro del sistema, con un historial visible y configurable para mantenerse informado en tiempo real.|
 
 
 ##  Actores Principales y sus Historias de Usuario
